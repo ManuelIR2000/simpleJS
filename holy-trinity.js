@@ -16,5 +16,6 @@ const newObject = idEqualsIndex.reduce((acc, user) => {
     return acc;
 }, {});
 
+console.log(filterUsers)
 
 console.log(newObject)
